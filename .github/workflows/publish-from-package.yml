@@ -23,7 +23,7 @@ jobs:
       # lerna expects to be authenticated for publishing to NPM. This step will fail CI if NPM is not authenticated
       - name: Check NPM authentication
         run: |
-          echo "//registry.npmjs.org/:_authToken=${{ secrets.SEMANTIC_RELEASE_NPM_TOKEN }}" >> .npmrc
+          echo "//registry.npmjs.org/:_authToken=${{ secrets.OPENEDX_SEMANTIC_RELEASE_NPM_TOKEN }}" >> .npmrc
           npm whoami
       - name: Install and Setup Dependencies
         run: npm ci
